@@ -35,6 +35,12 @@ Full-featured NetFlow/IPFIX collector with SIEM-scale dashboards.
 https://fastnetmon.com  
 DDoS detection using NetFlow, sFlow, and SPAN traffic.
 
+### **probectl**
+
+https://github.com/ctlplne/probectl
+
+Self-hosted collector for NetFlow, IPFIX and sFlow records with per-tenant flow analysis.
+
 ---
 
 ## Flow Analysis Tools
